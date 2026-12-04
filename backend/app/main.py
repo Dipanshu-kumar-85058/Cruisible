@@ -1,3 +1,5 @@
+# main file - main.py
+
 """FastAPI entrypoint: upload, inspect and query datasets with natural language."""
 from __future__ import annotations
 
@@ -194,8 +196,6 @@ def query(req: QueryRequest) -> QueryResponse:
 
 
 # ------------------------------------------------- static frontend (SPA)
-# Registered LAST so every /api/* route above (and FastAPI's /docs, /redoc and
-# /openapi.json, which are created at app start-up) take precedence.
 DIST_DIR = settings.frontend_dist
 INDEX_FILE = DIST_DIR / "index.html"
 
